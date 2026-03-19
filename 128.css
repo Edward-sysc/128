@@ -90,7 +90,7 @@ abbr {
 	position: relative;
 	width: 720px !important;
 	width /**/: 750px;
-	background: #fff url(/image/title.png) repeat-y;
+	background: #fff url(title.png) repeat-y;
 	border: 15px solid #fff;
 	margin: 0 auto;
 	padding: 0;
@@ -102,7 +102,7 @@ abbr {
 header {
 	width: 720px;
 	height: 220px;
-	background: #18d url(/image/dragon.jpg) no-repeat;
+	background: #18d url(dragon.jpg) no-repeat;
 	background-size: cover; /* makes the image cover the header */
   position: relative; /* so you can position text absolutely if needed */
   color: white; /* text color */
@@ -218,7 +218,7 @@ footer a:hover, footer a:active {
 	}
 
 .design-selection h3 {
-	background: url(/image/select.gif);
+	background: url(select.gif);
 	}
 
 #lfavorites h3 {
@@ -227,7 +227,7 @@ footer a:hover, footer a:active {
 
 .design-selection li, #lfavorites li {
 	color: rgb(3, 3, 2);
-	background: url(/image/majestic-dragon-soars-stockcake.webp) repeat-x left bottom;
+	background: url(majestic-dragon-soars-stockcake.webp) repeat-x left bottom;
 	}
 
 .design-selection a:hover, .design-selection a:active, #lfavorites a:hover, #lfavorites a:active {
@@ -240,12 +240,12 @@ footer a:hover, footer a:active {
 	}
 
 .design-archives h3 {
-	background: url(/image/archives.gif);
+	background: url(archives.gif);
 	}
 
 .design-archives li {
 	color: #cf3;
-	background: url(/image/images.jpg) repeat-x left bottom;
+	background: url(images.jpg) repeat-x left bottom;
 	}
 
 .design-archives a:hover, .design-archives a:active {
@@ -258,12 +258,12 @@ footer a:hover, footer a:active {
 	}
 
 .zen-resources h3 {
-	background: url(/image/resources.gif);
+	background: url(resources.gif);
 	}
 
 .zen-resources li {
 	color: #fcc;
-	background: url(/image/majestic-dragon-soars-stockcake.webp) repeat-x left bottom;
+	background: url(majestic-dragon-soars-stockcake.webp) repeat-x left bottom;
 	}
 
 .zen-resources a:hover, .zen-resources a:active {
